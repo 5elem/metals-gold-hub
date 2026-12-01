@@ -17,4 +17,3 @@
 15. FXStreet (01.12.2026, 02:36 GMT, Dhwani Mehta), календарь и консенсус BLS по JOLTS (7,46 млн против 7,523 млн): https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-retreats-further-from-one-week-highs-ahead-of-key-us-data-202612010236
 16. TheStreet Pro (01.12.2026), консенсус Bloomberg по ISM Manufacturing PMI (55,0 против 55,5) и JOLTS (7,44 млн): https://pro.thestreet.com/stock-market-today/the-day-ahead-ism-jolts-and-huang-on-capitol-hill
 17. Traders4Traders, консенсус LSEG по ноябрьскому NFP (90 тыс. против 165 тыс., безработица 4,1%), ADP (80 тыс. против 86 тыс.) и ISM Services PMI (54,6 против 54,5): https://traders4traders.com/blog/us-jobs-report-december-2026-nfp-fed-risk
-18. Предыдущий выпуск хаба 5elem/metals-gold-hub (25.11.2026) для сверки канона и преемственности уровней: https://github.com/5elem/metals-gold-hub/blob/main/digests/2026-11-25/digest.md
