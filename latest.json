@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "timezone": "Europe/Tallinn",
   "metal": "Au",
   "author": "METALS NEWS",
   "format": "digest",
-  "digest": "digests/2026-12-13/digest.md",
-  "sources": "digests/2026-12-13/sources.md",
-  "path": "digests/2026-12-13/",
-  "updated_at": "2026-12-13T09:34:30+02:00",
+  "digest": "digests/2026-12-14/digest.md",
+  "sources": "digests/2026-12-14/sources.md",
+  "path": "digests/2026-12-14/",
+  "updated_at": "2026-12-14T09:34:00+02:00",
   "note": "Human-readable article summaries; site agents consume as-is."
 }
